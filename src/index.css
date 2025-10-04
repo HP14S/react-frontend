@@ -1,0 +1,10 @@
+*{
+   font-family: "DM Sans", sans-serif;
+   padding: 0px;
+   margin: 0px;
+   box-sizing: border-box;
+}
+.bg
+{
+  background-color: rgb(60, 12, 106);
+}
